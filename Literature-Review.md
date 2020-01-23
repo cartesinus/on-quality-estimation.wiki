@@ -9,4 +9,7 @@
 * Schmaltz, A., Kim, Y., Rush, A. M., & Shieber, S. M. (2016). Sentence-level grammatical error identification as sequence-to-sequence correction. arXiv preprint arXiv:1604.04677.
 * Lau, J. H., Clark, A., & Lappin, S. (2017). Grammaticality, acceptability, and probability: A probabilistic view of linguistic knowledge. Cognitive Science, 41(5), 1202-1241.
 * Langsford, S., Perfors, A., Hendrickson, A. T., Kennedy, L. A., & Navarro, D. J. (2018). Quantifying sentence acceptability measures: Reliability, bias, and variability. Glossa: a journal of general linguistics, 3(1).
-* Rikters, M., & Fishel, M. (2017). Confidence through attention. arXiv preprint arXiv:1710.03743.
+* Rikters, M., & Fishel, M. (2017). Confidence through attention. arXiv preprint arXiv:1710.03743.# Literature Review
+## Backlog
+* Graham, Y., Baldwin, T., Lynn, T., Dowling, M., Tounsi, L., & Eskevich, M. (2016). Is all that glitters in machine translation quality estimation really gold?.
+* Zhang, T., Kishore, V., Wu, F., Weinberger, K. Q., & Artzi, Y. (2019). BERTScore: Evaluating Text Generation with BERT. arXiv preprint arXiv:1904.09675.
