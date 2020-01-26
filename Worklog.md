@@ -21,3 +21,6 @@
 20200125 15:26-: will finish yesterday feature implementation (testing it). will add mlp.
 20200125 -18:20: mlp was added. feature extraction was fixed a little bit, and although it still need further work it is a step further.
 20200126 14:30-: will work moslty on report. once it is finished i will go back to feautre extraction module.
+20200126 -18:10: first version of report is ready. i've been working on feature extraction.
+20200126 22:04-: will work on feature extraction.
+20200126 -23:46: feature extraction although very slow is working for 13 out of 17 features.
