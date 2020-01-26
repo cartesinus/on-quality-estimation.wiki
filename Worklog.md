@@ -16,3 +16,8 @@
 20200122 -23:36: oh boy... i've been working for a long, long time on generation of features 4 and 5, based on SRILM and although some simple 2 token examples are working (i mean returning correct score), the remaining are a mess and I can really tell what is going on. what-the-heck
 20200123 21:50-: will work on sniplets for division data to 4 quartiles. also will move report-related description from repo to this wiki. 
 20200123 -22:07: ok, i'm to tired, only some minor changes to documentation.
+20200124 20:20-: will work on feature extraction.
+20200124 -23:22: added quantile freq function to feature extraction (but without checking). added lm sent prob function (but without checking). adding decision tree config and parts in learning module to run it. it's friday, so i'm not commiting a shit. this would definately break something and i'm drinking wine.
+20200125 15:26-: will finish yesterday feature implementation (testing it). will add mlp.
+20200125 -18:20: mlp was added. feature extraction was fixed a little bit, and although it still need further work it is a step further.
+20200126 14:30-: will work moslty on report. once it is finished i will go back to feautre extraction module.

@@ -23,14 +23,15 @@ but i'm not sure how to make header as in WMT18:
 1-gram^I4^I6^I15^I2838983^I$
 2-gram^I3^I5^I9^I130611^I$
 ```
-...simply counting and dividing? :dagger: [this?](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.QuantileTransformer.html) anyone?
+... is simply counting and dividing, like this:
 
 ```python
 import numpy as np
-from sklearn.preprocessing import QuantileTransformer
-data = np.loadtxt('ngram-count.en').reshape(1, -1)
-qt = QuantileTransformer(n_quantiles=4, random_state=0)
-qt.fit_transform(data)
+data = np.loadtxt('ngram-count.en')
+q1 = np.quantile(data, 0.25, interpolation='lower')
+q2 = np.quantile(data, 0.50, interpolation='lower')
+q3 = np.quantile(data, 0.75, interpolation='lower')
+q3 = np.quantile(data, 1.00, interpolation='lower')
 ```
 
 ## feature 1054 reverse
