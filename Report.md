@@ -115,3 +115,11 @@ Below we present results of best models trained in our experiments and stored in
 | MLP              | 83,56%    | 74,00%   |
 | SVM              | 83,05%    | 71,40%   |
 | Decision Trees   | 76,90%    | 66,90%   |
+
+## Examples
+
+| src                      | trg                            | pred | gt |
+|--------------------------|--------------------------------|------|----|
+| list item element      . | Listeneintrag .                | 0    | 1  |
+| connecting text frames . |   verbinden von Textrahmen .   | 0    | 1  |
+| see Mask Smart Filters . |  siehe Smartfilter maskieren . | 1    | 1  |
