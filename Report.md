@@ -121,5 +121,6 @@ Below we present results of best models trained in our experiments and stored in
 | src                      | trg                            | pred | gt |
 |--------------------------|--------------------------------|------|----|
 | list item element      . | Listeneintrag .                | 0    | 1  |
-| connecting text frames . |   verbinden von Textrahmen .   | 0    | 1  |
-| see Mask Smart Filters . |  siehe Smartfilter maskieren . | 1    | 1  |
+| connecting text frames . | verbinden von Textrahmen .     | 0    | 1  |
+| see Mask Smart Filters . | siehe Smartfilter maskieren .  | 1    | 1  |
+| advances a page .        | - fügt eine Seite an .         | 1    | 0  |
